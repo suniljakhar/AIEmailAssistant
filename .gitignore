@@ -1,0 +1,84 @@
+# =========================
+# Python cache & bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env/
+.env.*
+.venv/
+env/
+ENV/
+
+# =========================
+# Environment variables / secrets
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+logs/
+*.out
+*.err
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor settings
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Dependency managers
+# =========================
+pip-wheel-metadata/
+poetry.lock
+Pipfile.lock
+
+# =========================
+# AI / ML artifacts
+# =========================
+models/
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+
+# =========================
+# Temporary / misc
+# =========================
+*.tmp
+*.temp
+.cache/
